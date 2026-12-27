@@ -157,12 +157,12 @@ li .Subtext {
 }
 
 .container {
-  margin: 2% 0%;
+  margin: 1% 0%;
 
   display: flex;
   flex-wrap: wrap;
   width: 100%;
-  min-height: 50vh;
+  min-height: 25vh;
   gap: 2rem;
 
   justify-content: center;
@@ -267,6 +267,24 @@ video {
 img {
   width: 90%;
   margin: 1rem;
+}
+
+figure {
+  width: 90%;
+  margin: 1rem;
+  border-style: solid;
+  padding: 1%;
+
+
+  img {
+    width: 100%;
+    margin: 0;
+  }
+
+  figcaption {
+    font-size: .9vmax;
+    text-align: center;
+  }
 }
 
 .large-img {
